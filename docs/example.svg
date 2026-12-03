@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="464" viewBox="0 0 920 464" role="img" aria-labelledby="title desc">
+<title id="title">Timestamp alignment</title>
+<desc id="desc">Sample raster and signed right minus left residuals plotted at the left sample time, with zero and tolerance references.</desc>
+<rect width="920" height="464" fill="#fff"/>
+<g font-family="sans-serif" font-size="13" fill="#172534">
+<text x="24" y="31" font-size="22" font-weight="bold">Timestamp alignment</text>
+<text x="24" y="54">6 left · 6 right · 5 pairs</text>
+<text x="24" y="83" font-weight="bold">Sample raster</text>
+<text x="150" y="83">Coincident samples share a mark; hover for counts.</text>
+<text x="24" y="112">Left matched</text>
+<path d="M150 108h720" stroke="#e5e9ed"/>
+<g id="left-matched" stroke="#007974" stroke-width="2">
+<path d="M150 102v12"><title>t = 0 ns: 1 left matched</title></path>
+<path d="M264 102v12"><title>t = 10000000 ns: 1 left matched</title></path>
+<path d="M378 102v12"><title>t = 20000000 ns: 1 left matched</title></path>
+<path d="M607 102v12"><title>t = 40000000 ns: 1 left matched</title></path>
+<path d="M721 102v12"><title>t = 50000000 ns: 1 left matched</title></path>
+</g>
+<text x="24" y="132">Left unmatched</text>
+<path d="M150 128h720" stroke="#e5e9ed"/>
+<g id="left-unmatched" stroke="#b75013" stroke-width="2">
+<path d="M492 122v12"><title>t = 30000000 ns: 1 left unmatched</title></path>
+</g>
+<text x="24" y="156">Right matched</text>
+<path d="M150 152h720" stroke="#e5e9ed"/>
+<g id="right-matched" stroke="#007974" stroke-width="2">
+<path d="M161 146v12"><title>t = 1000000 ns: 1 right matched</title></path>
+<path d="M275 146v12"><title>t = 11000000 ns: 1 right matched</title></path>
+<path d="M390 146v12"><title>t = 21000000 ns: 1 right matched</title></path>
+<path d="M641 146v12"><title>t = 43000000 ns: 1 right matched</title></path>
+<path d="M755 146v12"><title>t = 53000000 ns: 1 right matched</title></path>
+</g>
+<text x="24" y="176">Right unmatched</text>
+<path d="M150 172h720" stroke="#e5e9ed"/>
+<g id="right-unmatched" stroke="#b75013" stroke-width="2">
+<path d="M870 166v12"><title>t = 63000000 ns: 1 right unmatched</title></path>
+</g>
+<text x="24" y="211" font-weight="bold">Residual: right minus left (ns)</text>
+<text x="295" y="211">Dashed: ±3,000,000 ns tolerance</text>
+<rect x="150" y="235" width="720" height="150" fill="#f6f8fa"/>
+<path id="zero" d="M150 310h720" stroke="#7c8995"/>
+<path id="tolerance-positive" d="M150 235h720" stroke="#8d481d" stroke-dasharray="5 4"/>
+<path id="tolerance-negative" d="M150 385h720" stroke="#8d481d" stroke-dasharray="5 4"/>
+<text x="142" y="314" text-anchor="end">0</text>
+<text x="142" y="239" text-anchor="end">+3,000,000</text>
+<text x="142" y="389" text-anchor="end">-3,000,000</text>
+<g id="residuals" fill="#3f51a5" stroke="#3f51a5" stroke-width="2">
+<circle cx="150" cy="285" r="2.5"><title>t = 0 ns: +1,000,000 ns</title></circle>
+<circle cx="264" cy="285" r="2.5"><title>t = 10000000 ns: +1,000,000 ns</title></circle>
+<circle cx="378" cy="285" r="2.5"><title>t = 20000000 ns: +1,000,000 ns</title></circle>
+<circle cx="607" cy="235" r="2.5"><title>t = 40000000 ns: +3,000,000 ns</title></circle>
+<circle cx="721" cy="235" r="2.5"><title>t = 50000000 ns: +3,000,000 ns</title></circle>
+</g>
+<path d="M150 385v5" stroke="#7c8995"/>
+<text x="150" y="409" text-anchor="middle">0</text>
+<path d="M330 385v5" stroke="#7c8995"/>
+<text x="330" y="409" text-anchor="middle">15,750,000</text>
+<path d="M510 385v5" stroke="#7c8995"/>
+<text x="510" y="409" text-anchor="middle">31,500,000</text>
+<path d="M690 385v5" stroke="#7c8995"/>
+<text x="690" y="409" text-anchor="middle">47,250,000</text>
+<path d="M870 385v5" stroke="#7c8995"/>
+<text x="870" y="409" text-anchor="middle">63,000,000</text>
+<text x="510" y="440" text-anchor="middle">Time since first sample (ns)</text>
+</g>
+</svg>

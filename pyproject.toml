@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stampair"
+dynamic = ["version"]
+description = "Measure one-to-one timestamp pairing feasibility in recorded sensor streams"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["robotics", "timestamps", "sensor-fusion", "synchronization"]
+dependencies = []
+
+[project.scripts]
+stampair = "stampair.cli:main"
+
+[tool.setuptools]
+packages = ["stampair"]
+
+[tool.setuptools.dynamic]
+version = {attr = "stampair.__version__"}

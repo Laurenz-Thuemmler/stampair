@@ -1,0 +1,2 @@
+recursive-include examples *.csv *.py
+recursive-include docs *.md *.svg
